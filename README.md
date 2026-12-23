@@ -6,7 +6,7 @@
 
 Game giải đố góc nhìn thứ nhất. Bạn cầm một cây đèn trong rạp múa rối bóng bỏ hoang. **Bóng tối phía sau mọi vật dưới đèn của bạn là khối rắn.** Dịch đèn để nắn bóng thành cầu, thành bậc, thành tường, ghim nó lại rồi bước lên. Giọng ông Bầu trên đĩa than dẫn đường cho bạn, nhưng lời ông không khớp với những gì người học trò cũ đã viết trong bóng tối.
 
-**[⬇ Tải bản Windows (bản 1.1, khoảng 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/releases/latest)**: giải nén rồi chạy `DarkestUnderTheLamp.exe`.
+**[⬇ Tải bản Windows (bản 1.1, khoảng 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/raw/main/download/DarkestUnderTheLamp_v1.1_Windows.zip)**: giải nén rồi chạy `DarkestUnderTheLamp.exe` (Windows 10/11 64-bit). Nếu Windows cảnh báo vì file chưa ký số, bấm "More info" rồi "Run anyway".
 
 | | |
 |---|---|
@@ -76,7 +76,7 @@ Portfolio: [tuannor.github.io](https://tuannor.github.io)
 
 A first-person puzzle game. You hold a lamp inside an abandoned shadow-puppet theatre, and **the darkness behind everything under your lamp is solid.** Move the lamp to stretch a shadow into a bridge, a step or a wall, pin it, then walk on it. Old Mr. Bầu guides you from a gramophone record, but what he says doesn't match what his former apprentice wrote in the dark.
 
-**[⬇ Download for Windows (v1.1, about 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/releases/latest)**: unzip and run `DarkestUnderTheLamp.exe`. In-game text and voice are in Vietnamese.
+**[⬇ Download for Windows (v1.1, about 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/raw/main/download/DarkestUnderTheLamp_v1.1_Windows.zip)**: unzip and run `DarkestUnderTheLamp.exe`. In-game text and voice are in Vietnamese.
 
 - 100 levels across 5 acts, 3 endings (two of them hidden).
 - **New in 1.1: Golden Tickets.** Each level has a pin target equal to the fewest pins an automated solver could find. Nothing is shown on your first play; after clearing a level you see your pin count and the target, and replays show a pin counter. 96 of 100 levels have a target; levels the solver could not prove get none, so no target is ever impossible.
