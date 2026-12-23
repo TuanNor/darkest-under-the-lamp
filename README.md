@@ -6,7 +6,7 @@
 
 Game giải đố góc nhìn thứ nhất. Bạn cầm một cây đèn trong rạp múa rối bóng bỏ hoang. **Bóng tối phía sau mọi vật dưới đèn của bạn là khối rắn.** Dịch đèn để nắn bóng thành cầu, thành bậc, thành tường, ghim nó lại rồi bước lên. Giọng ông Bầu trên đĩa than dẫn đường cho bạn, nhưng lời ông không khớp với những gì người học trò cũ đã viết trong bóng tối.
 
-**[⬇ Tải bản Windows (bản 1.1, khoảng 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/raw/main/download/DarkestUnderTheLamp_v1.1_Windows.zip)**: giải nén rồi chạy `DarkestUnderTheLamp.exe` (Windows 10/11 64-bit). Nếu Windows cảnh báo vì file chưa ký số, bấm "More info" rồi "Run anyway".
+**[⬇ Tải bản Windows (bản 1.2, khoảng 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/raw/main/download/DarkestUnderTheLamp_v1.2_Windows.zip)**: giải nén rồi chạy `DarkestUnderTheLamp.exe` (Windows 10/11 64-bit). Nếu Windows cảnh báo vì file chưa ký số, bấm "More info" rồi "Run anyway".
 
 | | |
 |---|---|
@@ -22,6 +22,15 @@ Game giải đố góc nhìn thứ nhất. Bạn cầm một cây đèn trong r�
 2. **Một cây đèn, nhiều nghĩa**: chỉ có đúng một công cụ. Nâng, hạ, đưa đèn ra xa người là cả bộ kỹ năng.
 3. **Kể bằng bóng tối**: không có cảnh cắt, truyện nằm trong phòng và trong chữ viết ở chỗ tối.
 4. **Tin người chơi**: không có chữ gợi ý, dạy luật bằng cách bày phòng.
+
+## Có gì mới trong bản 1.2
+
+| Phần | Thay đổi |
+|---|---|
+| **Hướng dẫn mở đầu** | Màn 1 thành màn tập: mỗi lần hiện một bước (nhìn quanh, đi, nhảy, ngồi, nâng hạ đèn, ghim bóng, bước lên khối bóng), làm đúng thì tự sang bước sau. Bấm Enter để bỏ qua. |
+| **Ngồi bằng Ctrl** | Bấm Ctrl hoặc C để ngồi / đứng. |
+| **Chữ dễ đọc hơn** | Chữ trên phím không còn bị bóp nhỏ, phím rộng theo chữ; chữ gợi ý đổi sang phông dễ đọc hơn; bảng tên màn và bộ đếm ghim không còn sát mép màn hình. |
+| **Bụi** | Bớt bụi và chỉ hạt gần đèn mới sáng, không còn chấm lấm tấm khắp màn hình. |
 
 ## Có gì mới trong bản 1.1
 
@@ -76,9 +85,10 @@ Portfolio: [tuannor.github.io](https://tuannor.github.io)
 
 A first-person puzzle game. You hold a lamp inside an abandoned shadow-puppet theatre, and **the darkness behind everything under your lamp is solid.** Move the lamp to stretch a shadow into a bridge, a step or a wall, pin it, then walk on it. Old Mr. Bầu guides you from a gramophone record, but what he says doesn't match what his former apprentice wrote in the dark.
 
-**[⬇ Download for Windows (v1.1, about 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/raw/main/download/DarkestUnderTheLamp_v1.1_Windows.zip)**: unzip and run `DarkestUnderTheLamp.exe`. In-game text and voice are in Vietnamese.
+**[⬇ Download for Windows (v1.2, about 54 MB)](https://github.com/TuanNor/darkest-under-the-lamp/raw/main/download/DarkestUnderTheLamp_v1.2_Windows.zip)**: unzip and run `DarkestUnderTheLamp.exe`. In-game text and voice are in Vietnamese.
 
 - 100 levels across 5 acts, 3 endings (two of them hidden).
+- **New in 1.2:** a step-by-step tutorial in level 1 (skip with Enter), crouch on Ctrl as well as C, more legible key prompts and HUD.
 - **New in 1.1: Golden Tickets.** Each level has a pin target equal to the fewest pins an automated solver could find. Nothing is shown on your first play; after clearing a level you see your pin count and the target, and replays show a pin counter. 96 of 100 levels have a target; levels the solver could not prove get none, so no target is ever impossible.
 - **New in 1.1: per-act colour grading** (warm amber → dusty rose → faded film → cold night → velvet red), soft bloom, vignette, film grain, and dust that only shows inside the lamp's light.
 
